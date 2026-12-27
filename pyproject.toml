@@ -30,3 +30,8 @@ disable = [
 
 [tool.pylint.format]
 max-line-length = 88
+
+[tool.pysayme]
+roots = ["bespokeprompusher", "tests"]
+strict-roots = true
+strict-reasons = true

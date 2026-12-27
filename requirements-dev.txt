@@ -3,3 +3,4 @@ pytest-mock
 pytest-cov
 black
 pylint
+pysayme>=0.15
